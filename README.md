@@ -1,16 +1,24 @@
 ## Hi there 👋
 
 <!--
-**AlimahKenny/AlimahKenny** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AlimahKenny/AlimahKenny** is a ✨ _special_ ✨ repository because its 
 
-Here are some ideas to get you started:
+I'm and Information Technology student passionate about cybersecurity, networking, and cloud security. I'm currently building technical knowledge through hands-on learning, and personal projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Which an interest in Cloud Security Engineering, my goal is to develop the skills to become a professional.
+
+ABOUT ME
+Information Technology Graduate who majored in Networking
+Currently Exploring AWS, IAM, and Cloud Infrastructure
+Learning SIEM technologies and security monitoring
+Always learning, experimenting and improving my technical skills.
+
+TECHNOLOGIES & TOOLS
+- Python
+- Wazuh SIEM
+- Kali Linux
+- Ubuntu
+- AWS
+- Terraform
+
+
